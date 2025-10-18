@@ -1,0 +1,96 @@
+.cs-alert {
+  display: flex;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid transparent;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.cs-alert__icon {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.cs-alert__icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.cs-alert__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.cs-alert__title {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.cs-alert__message {
+  color: inherit;
+}
+
+.cs-alert__close {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.cs-alert__close:hover {
+  opacity: 1;
+}
+
+.cs-alert__close svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Variants */
+.cs-alert--info {
+  background-color: #e1f5fe;
+  border-color: #03a9f4;
+  color: #01579b;
+}
+
+.cs-alert--info .cs-alert__icon {
+  color: #0288d1;
+}
+
+.cs-alert--success {
+  background-color: #e8f5e9;
+  border-color: #4caf50;
+  color: #1b5e20;
+}
+
+.cs-alert--success .cs-alert__icon {
+  color: #388e3c;
+}
+
+.cs-alert--warning {
+  background-color: #fff3e0;
+  border-color: #ff9800;
+  color: #e65100;
+}
+
+.cs-alert--warning .cs-alert__icon {
+  color: #f57c00;
+}
+
+.cs-alert--error {
+  background-color: #ffebee;
+  border-color: #f44336;
+  color: #b71c1c;
+}
+
+.cs-alert--error .cs-alert__icon {
+  color: #d32f2f;
+}

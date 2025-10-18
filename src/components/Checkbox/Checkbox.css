@@ -1,0 +1,103 @@
+.cs-checkbox-wrapper {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.cs-checkbox-container {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.cs-checkbox {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.cs-checkbox-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #bdbdbd;
+  border-radius: 0.25rem;
+  background-color: #ffffff;
+  transition: all 0.2s ease-in-out;
+  color: #ffffff;
+}
+
+.cs-checkbox-box--sm {
+  width: 1rem;
+  height: 1rem;
+}
+
+.cs-checkbox-box--md {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.cs-checkbox-box--lg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.cs-checkbox-icon {
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transform: scale(0.5);
+  transition: all 0.2s ease-in-out;
+}
+
+.cs-checkbox:checked + .cs-checkbox-box {
+  background-color: #2196f3;
+  border-color: #2196f3;
+}
+
+.cs-checkbox:checked + .cs-checkbox-box .cs-checkbox-icon,
+.cs-checkbox[data-indeterminate="true"] + .cs-checkbox-box .cs-checkbox-icon {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.cs-checkbox[data-indeterminate="true"] + .cs-checkbox-box {
+  background-color: #2196f3;
+  border-color: #2196f3;
+}
+
+.cs-checkbox:focus-visible + .cs-checkbox-box {
+  outline: 2px solid #2196f3;
+  outline-offset: 2px;
+}
+
+.cs-checkbox-box--error {
+  border-color: #f44336;
+}
+
+.cs-checkbox:checked + .cs-checkbox-box--error {
+  background-color: #f44336;
+  border-color: #f44336;
+}
+
+.cs-checkbox-box--disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cs-checkbox:disabled ~ .cs-checkbox-label {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cs-checkbox-label {
+  font-size: 0.875rem;
+  color: #424242;
+  line-height: 1.5;
+  cursor: pointer;
+  user-select: none;
+}

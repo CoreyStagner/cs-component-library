@@ -1,0 +1,101 @@
+.cs-card {
+  background-color: #ffffff;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Elevation */
+.cs-card--elevation-0 {
+  box-shadow: none;
+  border: 1px solid #e0e0e0;
+}
+
+.cs-card--elevation-1 {
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+.cs-card--elevation-2 {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.cs-card--elevation-3 {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.cs-card--elevation-4 {
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Padding */
+.cs-card--padding-none {
+  padding: 0;
+}
+
+.cs-card--padding-sm {
+  padding: 0.75rem;
+}
+
+.cs-card--padding-md {
+  padding: 1.5rem;
+}
+
+.cs-card--padding-lg {
+  padding: 2rem;
+}
+
+/* Hoverable */
+.cs-card--hoverable {
+  cursor: pointer;
+}
+
+.cs-card--hoverable:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15), 0 10px 10px -5px rgba(0, 0, 0, 0.08);
+}
+
+/* Card Header */
+.cs-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.cs-card-header__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.cs-card-header__title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #212121;
+  line-height: 1.5;
+}
+
+.cs-card-header__subtitle {
+  font-size: 0.875rem;
+  color: #757575;
+  margin-top: 0.25rem;
+}
+
+.cs-card-header__action {
+  flex-shrink: 0;
+}
+
+/* Card Content */
+.cs-card-content {
+  padding: 1.5rem;
+}
+
+/* Card Footer */
+.cs-card-footer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #e0e0e0;
+}

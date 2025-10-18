@@ -1,0 +1,331 @@
+.cs-container {
+  box-sizing: border-box;
+}
+
+/* Display Modes */
+.cs-container--flex {
+  display: flex;
+}
+
+.cs-container--grid {
+  display: grid;
+}
+
+/* === FLEXBOX PROPERTIES === */
+
+/* Flex Direction */
+.cs-container--flex-row {
+  flex-direction: row;
+}
+
+.cs-container--flex-row-reverse {
+  flex-direction: row-reverse;
+}
+
+.cs-container--flex-column {
+  flex-direction: column;
+}
+
+.cs-container--flex-column-reverse {
+  flex-direction: column-reverse;
+}
+
+/* Justify Content (main axis) */
+.cs-container--justify-flex-start {
+  justify-content: flex-start;
+}
+
+.cs-container--justify-flex-end {
+  justify-content: flex-end;
+}
+
+.cs-container--justify-center {
+  justify-content: center;
+}
+
+.cs-container--justify-space-between {
+  justify-content: space-between;
+}
+
+.cs-container--justify-space-around {
+  justify-content: space-around;
+}
+
+.cs-container--justify-space-evenly {
+  justify-content: space-evenly;
+}
+
+/* Align Items (cross axis) */
+.cs-container--align-flex-start {
+  align-items: flex-start;
+}
+
+.cs-container--align-flex-end {
+  align-items: flex-end;
+}
+
+.cs-container--align-center {
+  align-items: center;
+}
+
+.cs-container--align-baseline {
+  align-items: baseline;
+}
+
+.cs-container--align-stretch {
+  align-items: stretch;
+}
+
+/* Flex Wrap */
+.cs-container--wrap-nowrap {
+  flex-wrap: nowrap;
+}
+
+.cs-container--wrap-wrap {
+  flex-wrap: wrap;
+}
+
+.cs-container--wrap-wrap-reverse {
+  flex-wrap: wrap-reverse;
+}
+
+/* === GRID PROPERTIES === */
+
+/* Grid Auto Flow */
+.cs-container--grid-flow-row {
+  grid-auto-flow: row;
+}
+
+.cs-container--grid-flow-column {
+  grid-auto-flow: column;
+}
+
+.cs-container--grid-flow-row-dense {
+  grid-auto-flow: row dense;
+}
+
+.cs-container--grid-flow-column-dense {
+  grid-auto-flow: column dense;
+}
+
+/* === GAP (works for both Flexbox and Grid) === */
+.cs-container--gap-0 {
+  gap: 0;
+}
+
+.cs-container--gap-1 {
+  gap: 0.25rem;
+}
+
+.cs-container--gap-2 {
+  gap: 0.5rem;
+}
+
+.cs-container--gap-3 {
+  gap: 0.75rem;
+}
+
+.cs-container--gap-4 {
+  gap: 1rem;
+}
+
+.cs-container--gap-5 {
+  gap: 1.25rem;
+}
+
+.cs-container--gap-6 {
+  gap: 1.5rem;
+}
+
+.cs-container--gap-8 {
+  gap: 2rem;
+}
+
+.cs-container--gap-10 {
+  gap: 2.5rem;
+}
+
+.cs-container--gap-12 {
+  gap: 3rem;
+}
+
+.cs-container--gap-16 {
+  gap: 4rem;
+}
+
+.cs-container--gap-20 {
+  gap: 5rem;
+}
+
+.cs-container--gap-24 {
+  gap: 6rem;
+}
+
+.cs-container--gap-32 {
+  gap: 8rem;
+}
+
+/* === MAX WIDTH === */
+.cs-container--max-xs {
+  max-width: 20rem; /* 320px */
+}
+
+.cs-container--max-sm {
+  max-width: 24rem; /* 384px */
+}
+
+.cs-container--max-md {
+  max-width: 28rem; /* 448px */
+}
+
+.cs-container--max-lg {
+  max-width: 32rem; /* 512px */
+}
+
+.cs-container--max-xl {
+  max-width: 36rem; /* 576px */
+}
+
+.cs-container--max-2xl {
+  max-width: 42rem; /* 672px */
+}
+
+.cs-container--max-full {
+  max-width: 100%;
+}
+
+.cs-container--max-none {
+  max-width: none;
+}
+
+/* === PADDING === */
+.cs-container--p-0 {
+  padding: 0;
+}
+
+.cs-container--p-1 {
+  padding: 0.25rem;
+}
+
+.cs-container--p-2 {
+  padding: 0.5rem;
+}
+
+.cs-container--p-3 {
+  padding: 0.75rem;
+}
+
+.cs-container--p-4 {
+  padding: 1rem;
+}
+
+.cs-container--p-5 {
+  padding: 1.25rem;
+}
+
+.cs-container--p-6 {
+  padding: 1.5rem;
+}
+
+.cs-container--p-8 {
+  padding: 2rem;
+}
+
+.cs-container--p-10 {
+  padding: 2.5rem;
+}
+
+.cs-container--p-12 {
+  padding: 3rem;
+}
+
+.cs-container--p-16 {
+  padding: 4rem;
+}
+
+.cs-container--p-20 {
+  padding: 5rem;
+}
+
+.cs-container--p-24 {
+  padding: 6rem;
+}
+
+.cs-container--p-32 {
+  padding: 8rem;
+}
+
+/* === MARGIN === */
+.cs-container--m-0 {
+  margin: 0;
+}
+
+.cs-container--m-1 {
+  margin: 0.25rem;
+}
+
+.cs-container--m-2 {
+  margin: 0.5rem;
+}
+
+.cs-container--m-3 {
+  margin: 0.75rem;
+}
+
+.cs-container--m-4 {
+  margin: 1rem;
+}
+
+.cs-container--m-5 {
+  margin: 1.25rem;
+}
+
+.cs-container--m-6 {
+  margin: 1.5rem;
+}
+
+.cs-container--m-8 {
+  margin: 2rem;
+}
+
+.cs-container--m-10 {
+  margin: 2.5rem;
+}
+
+.cs-container--m-12 {
+  margin: 3rem;
+}
+
+.cs-container--m-16 {
+  margin: 4rem;
+}
+
+.cs-container--m-20 {
+  margin: 5rem;
+}
+
+.cs-container--m-24 {
+  margin: 6rem;
+}
+
+.cs-container--m-32 {
+  margin: 8rem;
+}
+
+.cs-container--m-auto {
+  margin: auto;
+}
+
+/* === UTILITY CLASSES === */
+.cs-container--center-x {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cs-container--full-width {
+  width: 100%;
+}
+
+.cs-container--full-height {
+  height: 100%;
+}
